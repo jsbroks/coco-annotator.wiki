@@ -1,3 +1,8 @@
+## Content
+- [Editor Shortcuts]()
+  - [Anywhere]()
+  - [Wand Tool]()
+
 ## Editor Shortcuts
 
 ### Anywhere
