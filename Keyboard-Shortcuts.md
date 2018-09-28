@@ -1,5 +1,5 @@
 ## Content
-- [Editor Shortcuts]()
+- [Editor Shortcuts](https://github.com/jsbroks/coco-annotator/wiki/Keyboard-Shortcuts#editor-shortcuts)
   - [Anywhere]()
   - [Wand Tool]()
 
