@@ -1,6 +1,7 @@
 ## Content
 - [Editor Shortcuts](https://github.com/jsbroks/coco-annotator/wiki/Keyboard-Shortcuts#editor-shortcuts)
   - [Anywhere](https://github.com/jsbroks/coco-annotator/wiki/Keyboard-Shortcuts#anywhere)
+  - [Polygon Tool](https://github.com/jsbroks/coco-annotator/wiki/Keyboard-Shortcuts#polygon-tool)
   - [Wand Tool](https://github.com/jsbroks/coco-annotator/wiki/Keyboard-Shortcuts#wand-tool)
 
 ## Editor Shortcuts
