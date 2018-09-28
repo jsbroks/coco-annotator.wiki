@@ -1,7 +1,7 @@
 ## Content
 - [Editor Shortcuts](https://github.com/jsbroks/coco-annotator/wiki/Keyboard-Shortcuts#editor-shortcuts)
   - [Anywhere](https://github.com/jsbroks/coco-annotator/wiki/Keyboard-Shortcuts#anywhere)
-  - [Wand Tool]()
+  - [Wand Tool](https://github.com/jsbroks/coco-annotator/wiki/Keyboard-Shortcuts#wand-tool)
 
 ## Editor Shortcuts
 
