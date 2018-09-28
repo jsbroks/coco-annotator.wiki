@@ -2,5 +2,5 @@
 - Getting Started
 - Tools
 - End-to-end Examples
-- [Keyboard Shortcuts](https://github.com/jsbroks/coco-annotator/wiki/Default-Keyboard-Shortcuts)
+- [Keyboard Shortcuts](https://github.com/jsbroks/coco-annotator/wiki/Keyboard-Shortcuts)
 - FAQ
