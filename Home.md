@@ -19,3 +19,4 @@ COCO Annotator provides many 2D image annotation features that other annotations
  - Useful API endpoints to analyze data
  - Import datasets already annotated in COCO format
  - Allow custom metadata for each instance or object
+ - Magic wand/select tool
