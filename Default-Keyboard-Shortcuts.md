@@ -1,7 +1,7 @@
 ## Editor Shortcuts
 
 ### Anywhere
-These shortcuts are always active no matter which tool is currently active.
+These shortcuts are always active no matter which tool is currently selected.
 
 | Keyboard Shortcut   |      Description |
 |:----------:|:-------------|
