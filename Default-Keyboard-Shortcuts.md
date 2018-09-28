@@ -8,8 +8,8 @@ These shortcuts are always active no matter which tool is currently selected.
 | `Ctrl+D` | Downloads coco and image |
 | `Ctrl+R` | Refreshs webpage |
 | `Ctrl+S` | Saves current annotations |
-| `Ctrl+Mousewheel` | Pans left or right |
-| `Shift+Mousewheel` | Pans up or down |
+| `Ctrl+Mousewheel` | Pans up or down |
+| `Shift+Mousewheel` | Pans left or right |
 | `C` | Centers image |
 | `P` | Activates polygon tool |
 | `S` | Activates select tool |
