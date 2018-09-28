@@ -1,6 +1,7 @@
-# Editor Shortcuts
+## Editor Shortcuts
 
-## Anywhere
+### Anywhere
+These shortcuts are always active no matter which tool is currently active.
 
 | Keyboard Shortcut   |      Description |
 |:----------:|:-------------|
@@ -13,3 +14,4 @@
 | `P` | Activates polygon tool |
 | `S` | Activates select tool |
 | `W` | Activates wand tool |
+
