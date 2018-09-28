@@ -26,4 +26,4 @@ These shortcuts are active when the Wand Tool is selected.
 
 | Keyboard Shortcut   |      Description |
 |:----------:|:-------------|
-| `Shift`+`D` | Subtracts selection |
+| `Shift`+`Click` | Subtracts selection |
