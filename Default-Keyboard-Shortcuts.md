@@ -11,7 +11,7 @@ These shortcuts are always active no matter which tool is currently selected.
 | Keyboard Shortcut   |      Description |
 |:----------:|:-------------|
 | `Ctrl`+`D` | Downloads coco and image |
-| `Ctrl`+`R` | Refreshs webpage |
+| `Ctrl`+`R` | Refreshes webpage |
 | `Ctrl`+`S` | Saves current annotations |
 | `Ctrl`+`Mousewheel` | Pans up or down |
 | `Shift`+`Mousewheel` | Pans left or right |
@@ -21,3 +21,9 @@ These shortcuts are always active no matter which tool is currently selected.
 | `S` | Activates select tool |
 | `W` | Activates wand tool |
 
+### Wand Tool
+These shortcuts are active when the Wand Tool is selected.
+
+| Keyboard Shortcut   |      Description |
+|:----------:|:-------------|
+| `Shift`+`D` | Subtracts selection |
