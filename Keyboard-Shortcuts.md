@@ -23,7 +23,7 @@ These shortcuts are always active no matter which tool is currently selected.
 | `W` | Activates wand tool |
 
 ### Polygon Tool
-These shortcuts are active when the Wand Tool is selected.
+These shortcuts are active when the Polygon Tool is selected.
 
 | Keyboard Shortcut | Description |
 |:----------:|:-------------|
