@@ -8,7 +8,7 @@
 ### Anywhere
 These shortcuts are always active no matter which tool is currently selected.
 
-| Keyboard Shortcut   |      Description |
+| Keyboard Shortcut | Description |
 |:----------:|:-------------|
 | `Ctrl`+`D` | Downloads coco and image |
 | `Ctrl`+`R` | Refreshes webpage |
@@ -21,9 +21,16 @@ These shortcuts are always active no matter which tool is currently selected.
 | `S` | Activates select tool |
 | `W` | Activates wand tool |
 
+### Polygon Tool
+These shortcuts are active when the Wand Tool is selected.
+
+| Keyboard Shortcut | Description |
+|:----------:|:-------------|
+| `Delete` | Removes current selection |
+
 ### Wand Tool
 These shortcuts are active when the Wand Tool is selected.
 
-| Keyboard Shortcut   |      Description |
+| Keyboard Shortcut | Description |
 |:----------:|:-------------|
 | `Shift`+`Click` | Subtracts selection |
