@@ -3,7 +3,7 @@
 ---
 
 1. [What is COCO Annotator?](https://github.com/jsbroks/coco-annotator/wiki#what-is-coco-annotator)
-2. [What does COCO Annotator solve?]()
+2. [What does COCO Annotator solve?](https://github.com/jsbroks/coco-annotator/wiki#what-does-coco-annotator-solve)
 
 ## What is COCO Annotator?
 
