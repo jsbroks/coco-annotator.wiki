@@ -7,7 +7,7 @@ In this example, we will create a basic shape dataset and import annotations alr
 ### Starting COCO Annotator
 
 
-### Creating a Dataset
+### Creating a Dataset and Categories
 
 
 ### Importing Images
