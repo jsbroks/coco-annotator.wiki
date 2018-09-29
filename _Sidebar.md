@@ -1,6 +1,6 @@
 - [Home](https://github.com/jsbroks/coco-annotator/wiki)
 - Getting Started
 - [Tools](https://github.com/jsbroks/coco-annotator/wiki/Tools)
-- End-to-end Examples
+- [End-to-end Examples](https://github.com/jsbroks/coco-annotator/wiki/Examples)
 - [Keyboard Shortcuts](https://github.com/jsbroks/coco-annotator/wiki/Keyboard-Shortcuts)
 - FAQ
