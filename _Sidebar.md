@@ -1,6 +1,6 @@
 - [Home](https://github.com/jsbroks/coco-annotator/wiki)
-- Getting Started
+- [Getting Started](https://github.com/jsbroks/coco-annotator/wiki/Getting-Started)
+  - [End-to-end Examples](https://github.com/jsbroks/coco-annotator/wiki/Creating-Basic-Shape-Dataset)
 - [Tools](https://github.com/jsbroks/coco-annotator/wiki/Tools)
-- [End-to-end Examples](https://github.com/jsbroks/coco-annotator/wiki/Examples)
 - [Keyboard Shortcuts](https://github.com/jsbroks/coco-annotator/wiki/Keyboard-Shortcuts)
 - FAQ
