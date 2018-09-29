@@ -19,3 +19,6 @@ docker-compose up --build
 Give it a few minutes to build the docker image.
 
 Now, you can now access the website (<http://localhost:5000/>).
+
+## End-to-end Examples
+ - [Creating a basic shapes dataset](https://github.com/jsbroks/coco-annotator/wiki/Creating-a-Basic-Shape-Dataset)
