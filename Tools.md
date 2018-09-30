@@ -1,7 +1,7 @@
 ## Polygon/Lasso Tool
 
 
-You can either click or click and drag to add points to the current selection. To complete a section you can either place a point close to the start of your selection or click 'Close Polygon' found in the options panel. Once closed a simplification is applied to remove any excessive points and then saved to the currently selected annotation layer.
+You can either click or click and drag to add points to the current selection. To complete a section you can either place a point close to the start of your selection or click 'Close Polygon' found in the options panel. Once closed a simplification is applied to remove any excessive points and saved to the currently selected annotation layer.
 
 Useful for creating accurate annotations, or annotation objects without distinct edges.
 
