@@ -35,3 +35,11 @@ These shortcuts are active when the Wand Tool is selected.
 | Keyboard Shortcut | Description |
 |:----------:|:-------------|
 | `Shift`+`Click` | Subtracts selection |
+
+### Eraser Tool
+These shortcuts are active when the Wand Tool is selected.
+
+| Keyboard Shortcut | Description |
+|:----------:|:-------------|
+| `]` | Increase eraser radius |
+| `[` | Decrease eraser radius |
