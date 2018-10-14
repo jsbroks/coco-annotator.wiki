@@ -11,6 +11,8 @@ git clone https://github.com/jsbroks/coco-annotator
 cd coco-annotator
 ```
 
+**Windows users, please read the following [section](https://github.com/jsbroks/coco-annotator/wiki/Getting-Started#windows-users) before continuing.**
+
 Run the application using docker compose:
 ```bash
 docker-compose up --build
