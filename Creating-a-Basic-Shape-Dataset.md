@@ -1,5 +1,7 @@
 In this end-to-end example, we will create a basic shape dataset and import annotations already in COCO format. Once imported, we will adjust some annotations and export the data back to COCO format.
 
+_You will need to download the [Shapes Dataset](https://drive.google.com/open?id=12Q-zmqWpj_7026Ux1CRKB6WEjSl8G2XY)._
+
 ### Installing COCO Annotator
 
 Please follow the instructions on [getting started](https://github.com/jsbroks/coco-annotator/wiki/Getting-Started) before continuing.
