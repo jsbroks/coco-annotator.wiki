@@ -8,7 +8,7 @@ is required. You can follow their documentation for installation in the links pr
 
 > If you do not want to us docker you can install the python dependencies using the `requirments.txt` and then run the Flask server. You also most setup a MongoDB database in order for the application to work.
 
-## Installing
+## Installing with Docker
 
 Create a copy of this repository:
 ```bash
