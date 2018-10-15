@@ -6,7 +6,7 @@ is required. You can follow their documentation for installation in the links pr
  - [Windows 10 Home Toolbox Download](https://docs.docker.com/toolbox/toolbox_install_windows/)
  - [Ubuntu Installation](https://docs.docker.com/install/linux/docker-ce/ubuntu/)
 
-> If you do not want to us docker you can install the python dependencies using the `requirments.txt` and then run the Flask server. You also most setup a MongoDB database in order for the application to work.
+> If you do not want to us docker you can install the python dependencies using the `requirments.txt` and then run the Flask server. You also most setup a MongoDB database and point the Flask server to it, in order for the annotator to work.
 
 ## Installing with Docker
 
