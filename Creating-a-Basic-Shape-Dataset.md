@@ -10,6 +10,8 @@ Once you have successfully launch COCO Annotator and navigated to the home page 
 
 <p align="center"><img src="https://i.imgur.com/UdrAgRE.png"></p>
 
+Before proceeding, check the top right to make sure you see `Done`. This indicates that the database has been connected to, and all data required has been loaded.
+
 Before we are able to annotate we must create a dataset with some categories. A Dataset contains images and is a way of separating different types of training data. If you would like more information about datasets or categories, you can click the blue information icon located beside the title.
 
 To create a dataset start by clicking the green `Create` button located under `Dataset` tile. A popup with ask for a name as well as categories; since we haven't created any categories there will be none in the list. Give it a unique name, and take note of the directory (found under `Folder`). Click create and you have successfully created your first Dataset!
