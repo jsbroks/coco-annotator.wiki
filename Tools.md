@@ -24,5 +24,7 @@ Useful for extracting objects from a flat background, quickly selecting an irreg
 
 > This tool can only be activated when an annotation layer is selected, otherwise, the tool is disabled.
 
+
+## Eraser Tool
 ## Saving Data
 
