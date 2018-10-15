@@ -19,10 +19,10 @@ Give it a few minutes to build the docker image.
 
 Now, you can now access the website (<http://localhost:5000/>).
 
-### Windows Users
+### Windows
 Due to limitations of CIFS implementation in Linux kernel, file change events in mounted folders of a host are not propagated to a container by Docker for Windows ([source](https://forums.docker.com/t/file-system-watch-does-not-work-with-mounted-volumes/12038)). You can install [docker-windows-volume-watcher](https://pypi.org/project/docker-windows-volume-watcher/) or move the files from within the docker to fix this issue.
 
-### MacOS Users
+### MacOS
 Installation has not been tested.
 
 ## End-to-end Examples
