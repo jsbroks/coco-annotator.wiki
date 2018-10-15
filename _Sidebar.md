@@ -1,6 +1,6 @@
 - [Home](https://github.com/jsbroks/coco-annotator/wiki)
 - [Getting Started](https://github.com/jsbroks/coco-annotator/wiki/Getting-Started)
-  - [Installation](https://github.com/jsbroks/coco-annotator/wiki/Getting-Started#installing)
+  - [Installing with Docker](https://github.com/jsbroks/coco-annotator/wiki/Getting-Started#installing-with-docker)
   - [End-to-end Example](https://github.com/jsbroks/coco-annotator/wiki/Creating-a-Basic-Shape-Dataset)
 - [Tools](https://github.com/jsbroks/coco-annotator/wiki/Tools)
 - [Keyboard Shortcuts](https://github.com/jsbroks/coco-annotator/wiki/Keyboard-Shortcuts)
