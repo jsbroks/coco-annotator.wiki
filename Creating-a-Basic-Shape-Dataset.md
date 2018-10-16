@@ -1,12 +1,19 @@
+## Content
 In this end-to-end example, we will create a basic shape dataset and import annotations already in COCO format. Once imported, we will adjust some annotations and export the data back to COCO format.
 
 _You will need to download the [Shapes Dataset](https://drive.google.com/open?id=12Q-zmqWpj_7026Ux1CRKB6WEjSl8G2XY)._
-## 
-### Installing COCO Annotator
+
+- [Installing COCO Annotator](https://github.com/jsbroks/coco-annotator/wiki/Creating-a-Basic-Shape-Dataset#installing-coco-annotator)
+- [Creating a Dataset and Categories](https://github.com/jsbroks/coco-annotator/wiki/Creating-a-Basic-Shape-Dataset#creating-a-dataset-and-categories)
+- [Importing Images](https://github.com/jsbroks/coco-annotator/wiki/Creating-a-Basic-Shape-Dataset#importing-images)
+- [Importing COCO Annotations](https://github.com/jsbroks/coco-annotator/wiki/Creating-a-Basic-Shape-Dataset#importing-coco-annotations)
+- [Exporting Dataset](https://github.com/jsbroks/coco-annotator/wiki/Creating-a-Basic-Shape-Dataset#exporting-dataset)
+
+## Installing COCO Annotator
 
 Please follow the instructions on [getting started](https://github.com/jsbroks/coco-annotator/wiki/Getting-Started) before continuing.
 
-### Creating a Dataset and Categories
+## Creating a Dataset and Categories
 
 Once you have successfully launch COCO Annotator and navigated to the home page you should be greeted with this page.
 
@@ -32,11 +39,11 @@ Once you click done you have added a category to the dataset and it should be di
 
 <p align="center"><img src="https://i.imgur.com/ld2KYSZ.png" width=100></p>
 
-### Importing Images
+## Importing Images
 
 
-### Importing COCO Annotations
+## Importing COCO Annotations
 
 
-### Exporting Dataset
+## Exporting Dataset
 
