@@ -19,3 +19,6 @@ This section contains breakdowns the Vue components.
 #### dataset-card.js
 #### image-card.js
 ### pagination.js
+
+## Libary
+
