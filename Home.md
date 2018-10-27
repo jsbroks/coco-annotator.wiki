@@ -18,5 +18,7 @@ COCO Annotator provides many 2D image annotation features that other annotations
  - Segmentation of objects
  - Useful API endpoints to analyze data
  - Import datasets already annotated in COCO format
+ - Annotated disconnected objects as a single instance
+ - Labeling image segments with any number of labels simultaneously
  - Allow custom metadata for each instance or object
  - Magic wand/select tool
