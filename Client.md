@@ -5,6 +5,6 @@ This section contains breakdowns the Vue components.
 
 ## annotation.js
 
-## annotation.js
+## async-status.js
 ## annotation.js
 ## annotation.js
