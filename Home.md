@@ -11,6 +11,7 @@ A web-based image annotation tool used to create training data for machine learn
 
 
 ## What does COCO Annotator solve?
+Computer vision systems have become significantly more efficient at tasks such as object detection, tracking, classification, and segmentation. Many of those systems utilize supervised learning techniques and train on large datasets of annotated images. As these datasets grow, however, annotating the images becomes increasingly more challenging and the efficiency of the annotation tool used becomes more essential. Unfortunately, very few annotation tools address this need for efficiency and versatility.
 
 COCO Annotator provides many 2D image annotation features that other annotations tool fall short:
  - Directly export to COCO format
