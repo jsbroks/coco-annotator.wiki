@@ -20,5 +20,20 @@ This section contains breakdowns the Vue components.
 #### image-card.js
 ### pagination.js
 
-## Libary
+## Libraries
 
+### Tools
+
+### Third-party
+
+#### axios
+
+#### paper.js
+
+#### magic-wand
+
+#### require.js
+
+#### simplify
+
+#### vue.js
