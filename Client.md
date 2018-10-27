@@ -5,12 +5,14 @@ Written in JavaScript (Vue) and served by flask, the client directory holds the 
 ## Components
 This section contains breakdowns the Vue components.
 
-### annotation.js
-### category.js
-### tool-panel.js
+### General
+#### async-status.js
+#### metadata.js
 
-### async-status.js
-### metadata.js
+### Annotator
+#### annotation.js
+#### category.js
+#### tool-panel.js
 
 ### Cards
 #### category-card.js
