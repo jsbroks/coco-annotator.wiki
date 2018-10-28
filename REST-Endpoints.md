@@ -1,0 +1,61 @@
+The COCO Annotator API is organized around REST. The API has predictable, resource-oriented URLs, and uses HTTP response codes to indicate API errors. JSON is returned by all API responses, including errors.
+
+A swagger interface can be found at `localhost:5000/api` which lists each endpoint and allows you to call it from your web browser.
+## Contents
+  - Image
+    - [GET `/image/`]()
+    - [GET `/image/{id}`]()
+  - Annotation
+  - Category
+  - Annotator
+  - Dataset
+  - Undo
+
+## Image
+
+### GET `/image/`
+
+Returns all images in the database.
+#### Augments
+None
+
+#### Example
+
+_Request:_
+`curl -X GET "http://localhost:5000/api/image/" -H "accept: application/json"`
+
+_Response:_
+```JSON
+[]
+```
+
+### GET `/image/{id}`
+
+Returns an image with the provided ID. Image ID's are sequentially generated when the image object is created in the database.
+
+| Augment | Required | Type | Default | Location | Description |
+|:--------|----------|------|---------|----------|-------------|
+| asAttachment| `false` | Boolean | `true` | URL paramter | Sends the image file with a `Content-Disposition: attachment` header |
+| width | `false` | Integer | Image Width | URL paramter | Returns image with provided width (Maintains aspect ratio) |
+| height | `false` | Integer | Image Height | URL paramter | Returns image with provided height (Maintains aspect ratio) |
+
+#### Example
+
+_Request:_
+`curl -X GET "http://localhost:5000/api/image/1?asAttachment=true"`
+
+_Response:_
+```JSON
+Binary Output
+```
+
+
+## Annotation
+
+## Category
+
+## Annotator
+
+## Dataset
+
+## Undo
