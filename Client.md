@@ -1,4 +1,4 @@
-Written in JavaScript (Vue) and served by flask, the client directory holds the static files which make calls the backend REST API to interact with the database.
+Written in JavaScript (Vue) and served by flask, the client directory holds the static files which make calls the backend [REST API](https://github.com/jsbroks/coco-annotator/wiki/rest-api) to interact with the database.
 
 ## Web Pages
 
