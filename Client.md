@@ -2,7 +2,7 @@ Written in JavaScript (Vue) and served by flask, the client directory holds the 
 
 ## Web Pages
 
-## Components
+## Vue Components
 This section contains breakdowns the Vue components.
 
 ### General
