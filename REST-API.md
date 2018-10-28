@@ -2,7 +2,7 @@ The COCO Annotator API is organized around REST. The API has predictable, resour
 
 A swagger interface can be found at `localhost:5000/api` which lists each endpoint and allows you to call it from your web browser.
 ## Contents
-  - Image
+  - [Image](https://github.com/jsbroks/coco-annotator/wiki/REST-API#image)
     - [GET `/image/`]()
     - [GET `/image/{id}`]()
   - Annotation
