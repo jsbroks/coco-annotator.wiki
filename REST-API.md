@@ -1,6 +1,7 @@
-The COCO Annotator API is organized around REST. The API has predictable, resource-oriented URLs, and uses HTTP response codes to indicate API errors. JSON is returned by all API responses, including errors.
+The COCO Annotator API is organized around [REST](https://en.wikipedia.org/wiki/Representational_state_transfer). The API has predictable, resource-oriented URLs, and uses HTTP response codes to indicate API errors. JSON is returned by most API responses and will be stated otherwise if not.
 
 A swagger interface can be found at `localhost:5000/api` which lists each endpoint and allows you to call it from your web browser.
+
 ## Contents
   - [Image](https://github.com/jsbroks/coco-annotator/wiki/REST-API#image)
     - [GET `/image/`](https://github.com/jsbroks/coco-annotator/wiki/REST-API#get-image)
