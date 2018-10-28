@@ -15,11 +15,11 @@ Please follow the instructions on [getting started](https://github.com/jsbroks/c
 
 ## Creating a Dataset and Categories
 
-Once you have successfully launch COCO Annotator and navigated to the home page you should be greeted with the following.
+Once you have successfully launch COCO Annotator and navigated to the home page you should be greeted with the following:
 
 <p align="center"><img src="https://i.imgur.com/UdrAgRE.png" width=500></p>
 
-Before proceeding, check the top right to make sure you see `Done`. This indicates that the client has successfully connected to the backend/database.
+Before proceeding, check the top right corner to make sure you see `Done`. This indicates that the client has successfully connected to the backend/database.
 
 Before we are able to annotate we must create a dataset with some categories. A Dataset contains images and is a way of separating different types of training data. If you would like more information about datasets or categories, you can click the blue information icon located beside the title.
 
