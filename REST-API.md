@@ -7,8 +7,8 @@ A swagger interface can be found at `localhost:5000/api` which lists each endpoi
     - [GET `/image/`](https://github.com/jsbroks/coco-annotator/wiki/REST-API#get-image)
     - POST `/image/`
     - [GET `/image/{id}`](https://github.com/jsbroks/coco-annotator/wiki/REST-API#get-imageid)
-    - DELETE `/image/{id}`
-    - GET `/image/{id}/coco`
+    - [DELETE `/image/{id}`](https://github.com/jsbroks/coco-annotator/wiki/REST-API#delete-imageid)`
+    - [GET `/image/{id}/coco`](https://github.com/jsbroks/coco-annotator/wiki/REST-API#get-imageidcoco)
   - Annotation
     - GET `/annotation/`
     - POST `/annotation/`
@@ -42,8 +42,6 @@ A swagger interface can be found at `localhost:5000/api` which lists each endpoi
 ### GET `/image/`
 
 Returns all images in the database.
-#### Augments
-None
 
 #### Example
 
@@ -73,6 +71,50 @@ _Request:_
 _Response:_
 ```JSON
 Binary Output
+```
+
+### DELETE `/image/{id}`
+
+[Partial](https://github.com/jsbroks/coco-annotator/issues/16#issuecomment-424030556) deletes an image with the provided ID. Image ID's are sequentially generated when the image object is created in the database.
+
+#### Example
+
+_Request:_
+`curl -X DELETE "http://localhost:5000/api/image/1`
+
+_Response:_
+```JSON
+{
+  "success": true
+}
+```
+
+### GET `/image/{id}/coco`
+
+Returns COCO format json which includes all annotations and categories.
+
+#### Example
+
+_Request:_
+`curl -X GET "http://localhost:5000/api/image/4/coco`
+
+_Response:_
+```JSON
+{
+  "images": [
+    {
+      "id": 4,
+      "path": "/data/datasets/Random_Dataset/Screenshot from 2018-10-15 19-20-24.png",
+      "dataset_id": 2,
+      "width": 653,
+      "height": 303,
+      "file_name": "Screenshot from 2018-10-15 19-20-24.png",
+      "metadata": {}
+    }
+  ],
+  "categories": [...],
+  "annotations": [...]
+}
 ```
 
 
