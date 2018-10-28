@@ -104,11 +104,11 @@ _Response:_
   "images": [
     {
       "id": 4,
-      "path": "/data/datasets/Random_Dataset/Screenshot from 2018-10-15 19-20-24.png",
+      "path": "/data/datasets/Random_Dataset/Image4.png",
       "dataset_id": 2,
       "width": 653,
       "height": 303,
-      "file_name": "Screenshot from 2018-10-15 19-20-24.png",
+      "file_name": "Image4.png",
       "metadata": {}
     }
   ],
