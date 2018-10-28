@@ -4,12 +4,37 @@ A swagger interface can be found at `localhost:5000/api` which lists each endpoi
 ## Contents
   - [Image](https://github.com/jsbroks/coco-annotator/wiki/REST-API#image)
     - [GET `/image/`](https://github.com/jsbroks/coco-annotator/wiki/REST-API#get-image)
-    - [GET `/image/{id}`](https://github.com/jsbroks/coco-annotator/wiki/REST-API#get-image-id)
+    - POST `/image/`
+    - [GET `/image/{id}`](https://github.com/jsbroks/coco-annotator/wiki/REST-API#get-imageid)
+    - DELETE `/image/{id}`
+    - GET `/image/{id}/coco`
   - Annotation
+    - GET `/annotation/`
+    - POST `/annotation/`
+    - GET `/annotation/{id}`
+    - DELETE `/annotation/{id}`
   - Category
+    - GET `/category/`
+    - POST `/category/`
+    - GET `/category/{id}`
+    - DELETE `/category/{id}`
+    - GET `/category/data`
   - Annotator
+    - POST `/annotator/data`
+    - GET `/annotator/data/{image_id}`
   - Dataset
+    - GET `/dataset/`
+    - POST `/dataset/`
+    - GET `/dataset/data`
+    - DELETE `/dataset/{id}`
+    - POST `/dataset/{id}`
+    - GET `/dataset/{id}/coco`
+    - POST `/dataset/{id}/coco`
+    - GET `/dataset/{id}/data`
   - Undo
+    - DELETE `/undo/`
+    - POST `/undo/`
+    - GET `/undo/`
 
 ## Image
 
