@@ -3,6 +3,7 @@
   - [Installing with Docker](https://github.com/jsbroks/coco-annotator/wiki/Getting-Started#installing-with-docker)
   - [End-to-end Example](https://github.com/jsbroks/coco-annotator/wiki/Creating-a-Basic-Shape-Dataset)
 - [Tools](https://github.com/jsbroks/coco-annotator/wiki/Tools)
+- [REST API](https://github.com/jsbroks/coco-annotator/wiki/rest-api)
 - [Implementation]()
   - [Client](https://github.com/jsbroks/coco-annotator/wiki/Client)
 - [Keyboard Shortcuts](https://github.com/jsbroks/coco-annotator/wiki/Keyboard-Shortcuts)
