@@ -15,7 +15,7 @@ Please follow the instructions on [getting started](https://github.com/jsbroks/c
 
 ## Creating a Dataset and Categories
 
-Once you have successfully launch COCO Annotator and navigated to the home page you should be greeted with this page.
+Once you have successfully launch COCO Annotator and navigated to the home page you should be greeted with the following.
 
 <p align="center"><img src="https://i.imgur.com/UdrAgRE.png" width=500></p>
 
