@@ -22,7 +22,7 @@ None
 #### Example
 
 _Request:_
-`curl -X GET "http://localhost:5000/api/image/" -H "accept: application/json"`
+`curl -X GET "http://localhost:5000/api/image/"`
 
 _Response:_
 ```JSON
