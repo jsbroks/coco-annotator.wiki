@@ -29,7 +29,7 @@ These shortcuts are active when the Polygon Tool is selected.
 
 | Keyboard Shortcut | Description |
 |:----------:|:-------------|
-| `Delete` | Removes current selection |
+| `Escape` | Removes current selection |
 
 ### Wand Tool
 These shortcuts are active when the Wand Tool is selected.
