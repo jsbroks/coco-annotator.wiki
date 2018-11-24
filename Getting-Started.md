@@ -6,7 +6,7 @@
     - [Development Build](https://github.com/jsbroks/coco-annotator/wiki/Getting-Started#Development-Build)
     - [Windows Users](https://github.com/jsbroks/coco-annotator/wiki/Getting-Started#Windows)
     - [Database Volume](https://github.com/jsbroks/coco-annotator/wiki/Getting-Started#Database-Volume)
-  - [End-to-end Examples](https://github.com/jsbroks/coco-annotator/wiki/Getting-Started#end-to-end-examples)
+  - [End-to-end Example](https://github.com/jsbroks/coco-annotator/wiki/Creating-a-Basic-Shape-Dataset)
 
 ## Prerequisites
 
