@@ -52,9 +52,14 @@ Development build provides hot reloading and serves the frontend and backend on 
 $ docker-compose up --build
 ```
 
+Frontend: http://localhost:8080/
+
+Backend: http://localhost:5000/api/
+
 It is important to note the development build is depending on ports. Since the backend is run on a different thread then the frontend, API on the frontend must be redirected to a different URL. Adjust of these ports must be done both within the `docker-compose.yml` and `client/vue.config.js` under `devServer` options.
 
 ### Windows
+
 Due to limitations of CIFS implementation in Linux kernel, file change events in mounted folders of a host are not propagated to a container by Docker for Windows ([source](https://forums.docker.com/t/file-system-watch-does-not-work-with-mounted-volumes/12038)). You can install [docker-windows-volume-watcher](https://pypi.org/project/docker-windows-volume-watcher/) or move the images into the datasets directory to fix this issue.
 
 ### Database Volume
