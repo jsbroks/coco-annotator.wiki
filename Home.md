@@ -7,13 +7,14 @@
 
 ## What is COCO Annotator?
 
-A web-based image annotation tool used to create training data for machine learning. It provides many distinct features including the ability to label an image segment (or part of a segment), track object instances, labeling objects with disconnected visible parts and efficiently storing the annotation and instances information in the well-know COCO format. The annotation process is delivered through an initiative and customizable interface similar to PhotoShop.
+COCO Annotator is a web-based  image  annotation tool designed for versatility and ease of use for efficiently label images to create training data for image localization and object detection. It provides many distinct features including the ability to label an image segment (or part of a segment), track object instances, labeling objects with disconnected visible parts, efficiently storing and export annotations in the well-know COCO format . Above all, _COCO Annotator_ automates the process of annotating images to allow rapid growth of datasets.
 
 
 ## What does COCO Annotator solve?
-Computer vision systems have become significantly more efficient at tasks such as object detection, tracking, classification, and segmentation. Many of those systems utilize supervised learning techniques and train on large datasets of annotated images. As these datasets grow, however, annotating the images becomes increasingly more challenging and the efficiency of the annotation tool used becomes more essential. Unfortunately, very few annotation tools address this need for efficiency and versatility.
+Computer vision systems have become significantly more efficient at tasks such as object detection, tracking, classification, and segmentation.  Many of those systems utilize supervised learning techniques and train on large datasets of annotated images. Hence efforts have now shifted to produced reliable datasets for training many of these computer vision systems. As these datasets grow, annotating the images becomes increasingly more challenging and the efficiency of the annotation tool used becomes more essential. Unfortunately, very few annotation tools address this need for efficiency and versatility. 
 
-COCO Annotator provides many 2D image annotation features that other annotations tool fall short, this includes:
+Several annotation tools are currently available, with most applications as a desktop installation. Once installed, users can manually defining regions in an image and creating a textual description. Generally objects can be marked by a bounding box, either directly, through a masking tool, or by marking points to define the containing area. _COCO Annotator_ allows users to annotate images using free-form curves or polygons and provides many additional features were other annotations tool fall short.
+
  - Directly export to COCO format
  - Segmentation of objects
  - Useful API endpoints to analyze data
