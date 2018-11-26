@@ -71,7 +71,7 @@ If a user would like to re-install COCO Annotator the task becomes more complica
 <p align="center"> Listing 4: Docker command for development build </p>
 
 ```bash
-$ docker volume rm cocoannotator_mongodb_data -f
+$ docker volume rm --force coco-annotator_mongodb_data
 ```
 
 ## End-to-end Examples
