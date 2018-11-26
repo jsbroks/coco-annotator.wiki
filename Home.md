@@ -23,3 +23,4 @@ Several annotation tools are currently available, with most applications as a de
  - Labeling image segments with any number of labels simultaneously
  - Allow custom metadata for each instance or object
  - Magic wand/select tool
+ - Generate datasets using google images
