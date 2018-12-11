@@ -2,12 +2,14 @@
 
 ---
 
-1. [What is COCO Annotator?](https://github.com/jsbroks/coco-annotator/wiki#what-is-coco-annotator)
-2. [What does COCO Annotator solve?](https://github.com/jsbroks/coco-annotator/wiki#what-does-coco-annotator-solve)
+- [What is COCO Annotator?](https://github.com/jsbroks/coco-annotator/wiki#what-is-coco-annotator)
+- [What does COCO Annotator solve?](https://github.com/jsbroks/coco-annotator/wiki#what-does-coco-annotator-solve)
+  - [Semi-automated Annotations](https://github.com/jsbroks/coco-annotator/wiki#semi-automated-annotations)
+  - [Annotation of Disconnected Objects](https://github.com/jsbroks/coco-annotator/wiki#annotation-of-disconnected-objects)
 
 ## What is COCO Annotator?
 
-COCO Annotator is a web-based  image  annotation tool designed for versatility and ease of use for efficiently label images to create training data for image localization and object detection. It provides many distinct features including the ability to label an image segment (or part of a segment), track object instances, labeling objects with disconnected visible parts, efficiently storing and export annotations in the well-know COCO format . Above all, _COCO Annotator_ automates the process of annotating images to allow rapid growth of datasets.
+COCO Annotator is a web-based image annotation tool designed for versatility and ease of use for efficiently label images to create training data for image localization and object detection. It provides many distinct features including the ability to label an image segment (or part of a segment), track object instances, labeling objects with disconnected visible parts, efficiently storing and export annotations in the well-know COCO format. Above all, _COCO Annotator_ automates the process of annotating images to allow rapid growth of datasets.
 
 
 ## What does COCO Annotator solve?
