@@ -34,7 +34,7 @@ For cluttered images such as that in _Figure 1_, the image tends to be dense wit
 <p align="center"><img width="400" src="https://akm-img-a-in.tosshub.com/indiatoday/images/story/201412/traffic-snarls-2_650_122914113653.jpg"></p>
 <p align="center">Figure 1: Traffic on an highway in Delhi</p>
 
-This problem is solved thought the use of two different methods. A tool called Magic Wand uses the flood fill algorithm to create selection of pixels similar in color and shade. The second method allows users to  configure external API call to a semi-trained model which then applies annotations return from the request.
+This problem is solved through the use of two different methods. A tool called Magic Wand uses the flood fill algorithm to create a selection of pixels similar in color and shade. The second method allows users to configure external API call to a semi-trained model which then applies annotations return from the request.
 
 ### Annotation of Disconnected Objects
 
