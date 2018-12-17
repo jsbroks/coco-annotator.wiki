@@ -99,7 +99,7 @@ If a user would like to re-install COCO Annotator the task becomes more complica
 <p align="center"> Listing 5: Docker command for removing volume </p>
 
 ```bash
-$ docker volume rm --force coco-annotator_mongodb_data
+$ docker volume rm --force cocoannotator_mongodb_data
 ```
 
 ### Creating Data Backups
