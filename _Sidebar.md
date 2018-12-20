@@ -15,7 +15,5 @@
   - [Polygon Tool](https://github.com/jsbroks/coco-annotator/wiki/Tools#polygonlasso-tool)
   - [Magic Wand](https://github.com/jsbroks/coco-annotator/wiki/Tools#magic-wand-tool)
 - [REST API](https://github.com/jsbroks/coco-annotator/wiki/rest-api)
-- [Implementation]()
-  - [Client](https://github.com/jsbroks/coco-annotator/wiki/Client)
 - [Keyboard Shortcuts](https://github.com/jsbroks/coco-annotator/wiki/Keyboard-Shortcuts)
 - FAQ
