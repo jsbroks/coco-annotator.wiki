@@ -22,12 +22,12 @@ Flood fill, also called seed fill, is the algorithm used in to create selections
 
 When a user clicks a pixels on the image, a selection is made using the [floodFill](https://github.com/Tamersoul/magic-wand-js/blob/master/js/magic-wand.js#L38-149) function which creates a binary mask. The gaussian-blur function, ([gaussBlurOnlyBorder](https://github.com/Tamersoul/magic-wand-js/blob/master/js/magic-wand.js#L347)), is then applied to the binary mask to smooth out any inconsistencies. The final step converts the mask into a contour array ([traceContours](https://github.com/Tamersoul/magic-wand-js/blob/master/js/magic-wand.js#L595)) which is passed to a [Paper JS](http://paperjs.org/reference/path/) object to create a visual selection.
 
-[_Wand Keyboard Shortcuts_](https://github.com/jsbroks/coco-annotator/wiki/Keyboard-Shortcuts#wand-tool)
-
 | Option | Type | Description |
 | ------ | ---- | ----------- |
 | Threshold | Number | Pixel similarity threshold |
 | Blur | Number | Amount to blur outline for smoother outlines |
+
+[_Wand Keyboard Shortcuts_](https://github.com/jsbroks/coco-annotator/wiki/Keyboard-Shortcuts#wand-tool)
 
 > This tool can only be activated when an annotation layer is selected, otherwise, the tool is disabled.
 
