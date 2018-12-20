@@ -57,7 +57,7 @@ Once you have found the image you would like to annotate, simply click on the im
 ### Annotations Panel (Right Panel)
 
 The right panel is used for managing states of your tools and annotations. This panel provides the ability too:
- - Nagviate to next or previous image
+ - Navigate to next or previous image
  - Create annotations
  - Change Settings
    - Add metadata
@@ -74,15 +74,16 @@ Additional features are available by clicking the settings button on the annotat
 
 ### Tool Panel (Left Panel)
 
-The left panel shows all tools currently available. Please read the [tool section on](https://github.com/jsbroks/coco-annotator/wiki/Tools) the wiki page for a more detailed break down.
+The left panel shows all tools currently available. Please read the [tool section on](https://github.com/jsbroks/coco-annotator/wiki/Tools) the wiki page for a more detailed breakdown.
 
 ### Saving
 
-Please note once you have completed annotating closing the browser will not save any anotations you have created. The follow actions will trigger a save event:
+Please note once you have completed annotating closing the browser will not save any annotations you have created. The following actions will trigger a save event:
 
-- Clicking an link using the navigation bar
-- Clicking the save icon in the tool bar
-- Going to the next or pervious image using the annotation panel
+- Clicking a link using the navigation bar
+- Clicking the save icon in the toolbar
+- Going to the next or previous image using the annotation panel
 
 ## Exporting Data
 
+Navigate to the datasets card click the `Download COCO` options found in the dropdown of the dataset card. This will download a JSON file in COCO format of all annotations and images.
