@@ -2,7 +2,7 @@ Tools are built with Vue components that use the `tool.js` mixin to inherit func
 
 ## Polygon/Lasso Tool
 
-You can either click or click and drag to add points to the current selection. To complete a section you can either place a point close to the start of your selection or click 'Close Polygon' found in the options panel. Once closed a simplification is applied to remove any excessive points and saved to the currently selected object layer.
+The Polygon Tool creates polygonal shapes and paths (shape outlines). To complete a section place an point close to the start of your selection or click 'Close Polygon' found in the options panel. Once closed a simplification is applied to remove any excessive points and saved to the currently selected object layer.
 
 Useful for creating accurate annotations, or annotation objects without distinct edges.
 
@@ -11,7 +11,6 @@ Useful for creating accurate annotations, or annotation objects without distinct
 | Guidance | Toggle | Draws a line between the cursor and last added point |
 | Delete Polygon | Operation | Removes currently selected polygon |
 | Complete Distance | Integer | Distance between first and last point to trigger automatic completion |
-| Simplify | Integer | Amount to simplify polygon on completion |
 
 [_Polygon Keyboard Shortcuts_](https://github.com/jsbroks/coco-annotator/wiki/Keyboard-Shortcuts#polygon-tool)
 
@@ -21,10 +20,16 @@ Useful for creating accurate annotations, or annotation objects without distinct
 
 Flood fill, also called seed fill, is the algorithm used in to create selections using the Magic Wand Tool. It works by determining the area connected to a given pixel by expanding outward until pixels no-longer are similar. It is useful for extracting objects from a flat background, quickly selecting an irregularly shaped area, or selecting a distinctly-colored element. This tool uses a library created by Paul Tamersoul called `magic-wand-js`.
 
+When a user clicks a pixels on the image, a selection is made using the [floodFill](https://github.com/Tamersoul/magic-wand-js/blob/master/js/magic-wand.js#L38-149) function which creates a binary mask. The gaussian-blur function, ([gaussBlurOnlyBorder](https://github.com/Tamersoul/magic-wand-js/blob/master/js/magic-wand.js#L347)), is then applied to the binary mask to smooth out any inconsistencies. The final step converts the mask into a contour array ([traceContours](https://github.com/Tamersoul/magic-wand-js/blob/master/js/magic-wand.js#L595)) which is passed to a [Paper JS](http://paperjs.org/reference/path/) object to create a visual selection.
+
 [_Wand Keyboard Shortcuts_](https://github.com/jsbroks/coco-annotator/wiki/Keyboard-Shortcuts#wand-tool)
 
-> This tool can only be activated when an annotation layer is selected, otherwise, the tool is disabled.
+| Option | Type | Description |
+| ------ | ---- | ----------- |
+| Threshold | Number | Pixel similarity threshold |
+| Blur | Number | Amount to blur outline for smoother outlines |
 
+> This tool can only be activated when an annotation layer is selected, otherwise, the tool is disabled.
 
 ## Eraser Tool
 ## Saving Data
