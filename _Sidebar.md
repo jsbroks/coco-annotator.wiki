@@ -10,7 +10,7 @@
   - [Creating Datasets](https://github.com/jsbroks/coco-annotator/wiki/Usage#Creating-Datasets)
   - [Importing Images](https://github.com/jsbroks/coco-annotator/wiki/Usage#Importing-Images)
   - [Annotating Images](https://github.com/jsbroks/coco-annotator/wiki/Usage#Annotating-Images)
-  - [Exporting Data](https://github.com/jsbroks/coco-annotator/wiki/Usage#Exporting-Dat
+  - [Exporting Data](https://github.com/jsbroks/coco-annotator/wiki/Usage#Exporting-Data)
 - [Tools](https://github.com/jsbroks/coco-annotator/wiki/Tools)
 - [REST API](https://github.com/jsbroks/coco-annotator/wiki/rest-api)
 - [Implementation]()
