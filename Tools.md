@@ -1,8 +1,12 @@
+## Contents
+  - [Polygon Tool](https://github.com/jsbroks/coco-annotator/wiki/Tools#polygonlasso-tool)
+  - [Magic Wand](https://github.com/jsbroks/coco-annotator/wiki/Tools#magic-wand)
+
 Tools are built with Vue components that use the `tool.js` mixin to inherit functions and properties. The mixins act as a parent class and bring structure to the design of tools in the annotator. Each tool initializes a [Paper Tool](http://paperjs.org/reference/tool/), which is then configured to call specific functions within the component on common events which are overwritten by the child class. The mixin also sets the tools icon, appropriate colors and manages the tools state.
 
 ## Polygon/Lasso Tool
 
-The Polygon Tool creates polygonal shapes and paths (shape outlines). To complete a section place an point close to the start of your selection or click 'Close Polygon' found in the options panel. Once closed a simplification is applied to remove any excessive points and saved to the currently selected object layer.
+The Polygon Tool creates polygonal shapes and paths (shape outlines). To complete a section place a point close to the start of your selection or click 'Close Polygon' found in the options panel. Once closed a simplification is applied to remove any excessive points and saved to the currently selected object layer.
 
 Useful for creating accurate annotations, or annotation objects without distinct edges.
 
