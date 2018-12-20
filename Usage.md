@@ -54,10 +54,35 @@ To open the image annotation tool, click on a dataset in which the image you wan
 
 Once you have found the image you would like to annotate, simply click on the image to open it in the annotator. In this section, we will briefly look at creating your first annotation. More information can be found in the Tools section on how to improve this process.
 
+### Annotations Panel (Right Panel)
 
+The right panel is used for managing states of your tools and annotations. This panel provides the ability too:
+ - Nagviate to next or previous image
+ - Create annotations
+ - Change Settings
+   - Add metadata
+   - Change colors
+ - Delete annotations
+ - Search for category or annotation
+ - Manage settings of the selected tool
 
+#### Creating Annotations 
 
-## Annotating Images
+By clicking the `+` icon located beside each category name, it will create an annotation in the corresponding section. You can use the eye icons to toggle the visibility of the annotation or category. The annotation highlighted in green will the layer in which the tool selected will be applied too.
+
+Additional features are available by clicking the settings button on the annotation such adding metadata, setting a name, and changing the color.
+
+### Tool Panel (Left Panel)
+
+The left panel shows all tools currently available. Please read the [tool section on](https://github.com/jsbroks/coco-annotator/wiki/Tools) the wiki page for a more detailed break down.
+
+### Saving
+
+Please note once you have completed annotating closing the browser will not save any anotations you have created. The follow actions will trigger a save event:
+
+- Clicking an link using the navigation bar
+- Clicking the save icon in the tool bar
+- Going to the next or pervious image using the annotation panel
 
 ## Exporting Data
 
