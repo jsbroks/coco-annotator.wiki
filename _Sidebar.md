@@ -12,6 +12,8 @@
   - [Annotating Images](https://github.com/jsbroks/coco-annotator/wiki/Usage#Annotating-Images)
   - [Exporting Data](https://github.com/jsbroks/coco-annotator/wiki/Usage#Exporting-Data)
 - [Tools](https://github.com/jsbroks/coco-annotator/wiki/Tools)
+  - [Polygon Tool](https://github.com/jsbroks/coco-annotator/wiki/Tools#polygonlasso-tool)
+  - [Magic Wand](https://github.com/jsbroks/coco-annotator/wiki/Tools#magic-wand
 - [REST API](https://github.com/jsbroks/coco-annotator/wiki/rest-api)
 - [Implementation]()
   - [Client](https://github.com/jsbroks/coco-annotator/wiki/Client)
