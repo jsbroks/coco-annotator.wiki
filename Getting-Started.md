@@ -7,7 +7,6 @@
     - [Windows Users](https://github.com/jsbroks/coco-annotator/wiki/Getting-Started#Windows)
     - [Database Volume](https://github.com/jsbroks/coco-annotator/wiki/Getting-Started#Database-Volume)
     - [Creating Data Backups](https://github.com/jsbroks/coco-annotator/wiki/Getting-Started#Creating-Data-Backups)
-  - [End-to-end Example](https://github.com/jsbroks/coco-annotator/wiki/Creating-a-Basic-Shape-Dataset)
 
 ## Prerequisites
 
@@ -105,6 +104,3 @@ $ docker volume rm --force cocoannotator_mongodb_data
 ### Creating Data Backups
 
 Creating backups of your datasets is always recommend for many reasons. In order to successfully backup all data create by this annotation tool, it will require completion in two parts. First, the user can create a copy of the `/datasets/` directory found at the root of the project. To backup a data volume you can run a new container using the volume you want to backup and executing the tar command to produce an archive of the volume content as described in the [docker user guide](https://docs.docker.com/storage/volumes/#backup-restore-or-migrate-data-volumes).
-
-## End-to-end Examples
- - [Creating a basic shapes dataset](https://github.com/jsbroks/coco-annotator/wiki/Creating-a-Basic-Shape-Dataset)
