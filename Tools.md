@@ -1,6 +1,6 @@
 ## Contents
   - [Polygon Tool](https://github.com/jsbroks/coco-annotator/wiki/Tools#polygonlasso-tool)
-  - [Magic Wand](https://github.com/jsbroks/coco-annotator/wiki/Tools#magic-wand)
+  - [Magic Wand](https://github.com/jsbroks/coco-annotator/wiki/Tools#magic-wand-tool)
 
 Tools are built with Vue components that use the `tool.js` mixin to inherit functions and properties. The mixins act as a parent class and bring structure to the design of tools in the annotator. Each tool initializes a [Paper Tool](http://paperjs.org/reference/tool/), which is then configured to call specific functions within the component on common events which are overwritten by the child class. The mixin also sets the tools icon, appropriate colors and manages the tools state.
 
