@@ -6,9 +6,11 @@
     - [Production Build](https://github.com/jsbroks/coco-annotator/wiki/Getting-Started#Production-Build)
     - [Development Build](https://github.com/jsbroks/coco-annotator/wiki/Getting-Started#Development-Build)
 - [Usage](https://github.com/jsbroks/coco-annotator/wiki/Usage)
-  - [Creating Categories](https://github.com/jsbroks/coco-annotator/wiki/Usage#Create-Categories)
-  - [Creating Datasets](https://github.com/jsbroks/coco-annotator/wiki/Usage#Create-Datasets)
+  - [Creating Categories](https://github.com/jsbroks/coco-annotator/wiki/Usage#Prerequisites)
+  - [Creating Datasets](https://github.com/jsbroks/coco-annotator/wiki/Usage#Creating-Datasets)
   - [Importing Images](https://github.com/jsbroks/coco-annotator/wiki/Usage#Importing-Images)
+  - [Annotating Images](https://github.com/jsbroks/coco-annotator/wiki/Usage#Annotating-Images)
+  - [Exporting Data](https://github.com/jsbroks/coco-annotator/wiki/Usage#Exporting-Dat
 - [Tools](https://github.com/jsbroks/coco-annotator/wiki/Tools)
 - [REST API](https://github.com/jsbroks/coco-annotator/wiki/rest-api)
 - [Implementation]()
