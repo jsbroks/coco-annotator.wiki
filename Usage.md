@@ -50,6 +50,13 @@ The annotator will start adding the images to the dataset, give it a few seconds
 
 ## Annotating Images
 
+To open the image annotation tool, click on a dataset in which the image you want to annotate is within. A viewer of all images in the dataset will be presented. If you placed the images in subfolders you can use the subdirectories badges to help filter the images by clicking on them.
+
+Once you have found the image you would like to annotate, simply click on the image to open it in the annotator. In this section, we will briefly look at creating your first annotation. More information can be found in the Tools section on how to improve this process.
+
+
+
+
 ## Annotating Images
 
 ## Exporting Data
