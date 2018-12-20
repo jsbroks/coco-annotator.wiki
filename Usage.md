@@ -15,11 +15,13 @@ Navigate to the `Categories` tab found on the navigation bar, you will be presen
 
 Before we are able to annotate we must create a dataset with some categories. A Dataset contains images and is a way of separating different types of training data. If you would like more information about datasets or categories, you can click the blue information icon located beside the title.
 
-To create a dataset start by clicking the green `Create` button located under `Dataset` tile. A popup with ask for a name as well as categories (no categories will be listed, we will come back later and add some to our dataset). Give it a unique name, and take note of the directory (found under `Folder`) and click `Create Dataset`.
+To create a dataset start by clicking the green `Create` button located under `Dataset` tile. A popup with ask for a name as well as categories. Give it a unique name, and take note of the directory (found under `Folder`) and click `Create Dataset`.
 
 <p align="center"><img src="https://i.imgur.com/rHvdbOj.png" width=250></p>
 
-Go back to the `Datasets` tab and click the `Edit` options found in the dropdown of the dataset card. Your category should be displayed in the categories window. From here you can create and select as many categories as you want.
+### Adding Categories to an Existing Dataset
+
+Navigate to the datasets card click the `Edit` options found in the dropdown of the dataset card. Your category should be displayed in the categories window. From here you can change and select categories.
 
 <p align="center"><img src="https://i.imgur.com/jjMttDi.png" width=180></p>
 
