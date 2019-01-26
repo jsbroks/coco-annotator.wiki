@@ -37,12 +37,10 @@ Production build is the most stable and suitable for large scaling. To execute t
 <p align="center"> Listing 2: Docker command for production build </p>
 
 ```bash
-$ docker-compose -f docker-compose.prod.yml up --build
+$ docker-compose up --build
 ```
 
-Using `-f` to  specify  which  docker  compose  file  to  use  and `--build` to build the project.
-
-The docker composes the build in 2 stages. First, the Vue application is generated into static files which complies the code into its minimalist state. Secondly, these files are then served over flask using gunicon. After completion, the application can be found on http://localhost:5000. If the port does not suit your needs you can simply change the external port located in the `docker-compose.prod.yml` file.
+The docker composes the build in 2 stages. First, the Vue application is generated into static files which compiles the code into its minimalist state. Secondly, these files are then served over flask using gunicon. After completion, the application can be found on http://localhost:5000. If the port does not suit your needs you can simply change the external port located in the `docker-compose.prod.yml` file.
 
 ### Development Build
 
@@ -51,8 +49,9 @@ Development build provides hot reloading and serves the frontend and backend on 
 <p align="center"> Listing 3: Docker command for development build </p>
 
 ```bash
-$ docker-compose up --build
+$ docker-compose -f docker-compose.dev.yml up --build
 ```
+Using `-f` to specify which docker compose file to use and `--build` to build the project.
 
 Frontend: http://localhost:8080/
 
@@ -111,15 +110,17 @@ Creating backups of your datasets is always recommend for many reasons. In order
 
 Before updating, ensure the container has stopped running.
 
+<p align="center"> Listing 7: Updating docker image </p>
+
+```bash
+$ docker-compose pull
+```
+
+The docker image containers all of the docker files and does not require the repository to be updated. If you would like to upate the files aswell use:
+
 <p align="center"> Listing 6: Updating the git repository </p>
 
 ```bash
 $ git pull
-```
-
-<p align="center"> Listing 7: Updating docker image </p>
-
-```bash
-$ docker-compose -f docker-compose.prod.yml pull
 ```
 
