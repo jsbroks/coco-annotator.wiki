@@ -66,7 +66,7 @@ The Docker container can be stopped by navigating to the applications directory 
 <p align="center"> Listing 4: Docker command for stopping container </p>
 
 ```bash
-$ docker-compose up --build
+$ docker-compose down
 ```
 
 ### Windows
