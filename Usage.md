@@ -12,11 +12,15 @@
 ### User Permissions
 | Permissions | User | Owner | Admin |
 |-------------|:----:|:-----:|:-----:|
+| View images | X | X | X |
 | Create Annotations | X | X | X |
 | Delete Annotations | X | X | X |
 | Generate Images |  | X | X |
 | Download Dataset | | X | X |
-| Delete Dataset |  | X | X |    
+| Download Images | | X | X |
+| Delete Dataset |  | X | X |
+| Delete Images | | X | X |
+| Share Dataset | | X | X |    
 | Modify other users datasets | | | X |
 
 ## Creating Categories
