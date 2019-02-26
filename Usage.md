@@ -15,7 +15,7 @@
 
 **Owner** - Creator of a specific dataset
 
-**User** - A user the owner or admin has shared a dataset with
+**User** - The account a owner or admin has shared a dataset with
 
 
 | Permissions | User | Owner | Admin |
