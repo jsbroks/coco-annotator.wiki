@@ -6,6 +6,8 @@
     - [Production Build](https://github.com/jsbroks/coco-annotator/wiki/Getting-Started#Production-Build)
     - [Development Build](https://github.com/jsbroks/coco-annotator/wiki/Getting-Started#Development-Build)
 - [Usage](https://github.com/jsbroks/coco-annotator/wiki/Usage)
+  - [Creating Users](https://github.com/jsbroks/coco-annotator/wiki/Usage#Creating-Users )
+    - [User Permissions](https://github.com/jsbroks/coco-annotator/wiki/Usage#User-Permissions)
   - [Creating Categories](https://github.com/jsbroks/coco-annotator/wiki/Usage#Prerequisites)
   - [Creating Datasets](https://github.com/jsbroks/coco-annotator/wiki/Usage#Creating-Datasets)
   - [Importing Images](https://github.com/jsbroks/coco-annotator/wiki/Usage#Importing-Images)
