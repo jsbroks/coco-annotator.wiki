@@ -1,9 +1,23 @@
 ## Contents
-  - [Creating Categories](https://github.com/jsbroks/coco-annotator/wiki/Usage#Prerequisites)
+  - [Creating Users](https://github.com/jsbroks/coco-annotator/wiki/Usage#Creating-Users )
+    - [User Permissions](https://github.com/jsbroks/coco-annotator/wiki/Usage#User-Permissions)
+  - [Creating Categories](https://github.com/jsbroks/coco-annotator/wiki/Usage#Creating-Categories)
   - [Creating Datasets](https://github.com/jsbroks/coco-annotator/wiki/Usage#Creating-Datasets)
   - [Importing Images](https://github.com/jsbroks/coco-annotator/wiki/Usage#Importing-Images)
   - [Annotating Images](https://github.com/jsbroks/coco-annotator/wiki/Usage#Annotating-Images)
   - [Exporting Data](https://github.com/jsbroks/coco-annotator/wiki/Usage#Exporting-Data)
+
+## Creating Users
+
+### User Permissions
+| Permissions | User | Owner | Admin |
+|-------------|:----:|:-----:|:-----:|
+| Create Annotations | X | X | X |
+| Delete Annotations | X | X | X |
+| Generate Images |  | X | X |
+| Download Dataset | | X | X |
+| Delete Dataset |  | X | X |    
+| Modify other users datasets | | | X |
 
 ## Creating Categories
 
