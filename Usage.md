@@ -10,6 +10,14 @@
 ## Creating Users
 
 ### User Permissions
+
+**Admin** - User of highest permission
+
+**Owner** - Creator of a specific dataset
+
+**User** - A user the owner or admin has shared a dataset with
+
+
 | Permissions | User | Owner | Admin |
 |-------------|:----:|:-----:|:-----:|
 | View images | X | X | X |
