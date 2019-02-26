@@ -21,16 +21,11 @@
 | Permissions | User | Owner | Admin |
 |-------------|:----:|:-----:|:-----:|
 | View images | ✔️ | ✔️ | ✔️ |
-| Create Annotations | ✔️ | ✔️ | ✔️ |
-| Delete Annotations | ✔️ | ✔️ | ✔️ |
-| Edit Annotations | ✔️ | ✔️ | ✔️ |
+| Create/Edit/Delete Annotations | ✔️ | ✔️ | ✔️ |
 | Import Annotations | ✔️ | ✔️ | ✔️ |
-| Generate Images |  | ✔️ | ✔️ |
-| Download Dataset | | ✔️ | ✔️ |
-| Download Images | | ✔️ | ✔️ |
-| Delete Dataset |  | ✔️ | ✔️ |
-| Delete Images | | ✔️ | ✔️ |
-| Share Dataset | | ✔️ | ✔️ |    
+| Share/Download/Delete Dataset | | ✔️ | ✔️ |
+| Add/Download/Delete Images | | ✔️ | ✔️ |
+| Add Images |  | ✔️ | ✔️ |
 | Modify other users datasets | | | ✔️ |
 
 ## Creating Categories
