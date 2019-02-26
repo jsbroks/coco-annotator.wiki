@@ -24,6 +24,7 @@
 | Create Annotations | X | X | X |
 | Delete Annotations | X | X | X |
 | Edit Annotations | X | X | X |
+| Import Annotations | X | X | X |
 | Generate Images |  | X | X |
 | Download Dataset | | X | X |
 | Download Images | | X | X |
