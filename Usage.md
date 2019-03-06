@@ -56,7 +56,7 @@ Once you click done you have added a category to the dataset and it should be di
 
 ### File Watcher
 
-In this section, we will be looking at using the file watcher methods to import images into a dataset. For Windows users, the process is slightly different and a brief overview can be found here. While the annotator is running the datasets directory is being monitored for file events. Whenever an image is deleted, created or moved the corresponding event is reflected in the database.
+In this section, we will be looking at using the file watcher methods to import images into a dataset. For Windows users, the process is slightly different and a brief overview can be found here. While the annotator is running the `/datasets` directory (found at the root of the project) is being monitored for file events. Whenever an image is deleted, created or moved the corresponding event is reflected in the database.
 
 Advantages:
  - Easy to import large datasets
@@ -65,11 +65,14 @@ Advantages:
 
 Disadvantages:
  - Requires access to the machine running annotator
- - Complicated for windows users
+ - Slightly more complicated for windows users
 
-Navigate to the datasets directory located at the root of this project. Inside this folder, you should see folders with the names of the datasets you have created. From here simply place images inside the corresponding folder to add them to the dataset. Subfolders are highly recommended as they can be used as a filtering method in the client UI.
+#### Adding Images
 
-The annotator will start adding the images to the dataset, give it a few seconds before refreshing the client.
+Navigate to the datasets directory located at the root of the project. Inside this folder, you should see folders with the names of the datasets you have created. From here simply place images inside the corresponding folder to add them to the dataset. The annotator will start adding the images to the dataset, give it a few seconds before refreshing the client. If the images do not appear in the annotator use the re-scan button found in the user interface. 
+
+> Sub-folders are highly recommended as they can be used as a filtering method in the client UI.
+
 
 ## Annotating Images
 
