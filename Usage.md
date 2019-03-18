@@ -5,6 +5,7 @@
   - [Creating Datasets](https://github.com/jsbroks/coco-annotator/wiki/Usage#Creating-Datasets)
   - [Importing Images](https://github.com/jsbroks/coco-annotator/wiki/Usage#Importing-Images)
   - [Annotating Images](https://github.com/jsbroks/coco-annotator/wiki/Usage#Annotating-Images)
+    - [Using Models](https://github.com/jsbroks/coco-annotator/wiki/Usage#using-models)
   - [Exporting Data](https://github.com/jsbroks/coco-annotator/wiki/Usage#Exporting-Data)
 
 ## Creating Users
@@ -109,6 +110,18 @@ Please note once you have completed annotating closing the browser will not save
 - Clicking a link using the navigation bar
 - Clicking the save icon in the toolbar
 - Going to the next or previous image using the annotation panel
+
+### Using Models
+
+Using models such as MaskRCNN and DEXTER allow the annotation process to be semi-automated. Any model is supported as long as the user can create a endpoint which accepts an image in a post request and returns COCO formatted code containing the annotation information.
+
+#### MaskRCNN
+
+Mask-RCNN already comes setup up as a guide for implementing other models. A script can be found in the `/models/` directory to download the COCO weights. If you are using any model you must point the annotator to the URL. This option can be found in the annotator window under the settings modal (click the gear icon on the left toolbar).
+
+#### DEXTR
+
+DEXTR is a useful tool for quickly creating segmentation. Download the DEXTR weights to activate the tool. A script can be found in the `/models` directory.
 
 ## Exporting Data
 
