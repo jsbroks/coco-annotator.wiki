@@ -32,19 +32,19 @@ $ cd coco-annotator
 
 ### Production Build
 
-Production build is the most stable and suitable for large scaling. To execute the production build, using the `docker-compose.prod.yml` as follows:
+Production build is the most stable and suitable for large scaling. To execute the production build, using the `docker-compose.yml` as follows:
 
 <p align="center"> Listing 2: Docker command for production build </p>
 
 ```bash
-$ docker-compose up --build
+$ docker-compose up
 ```
 
-The docker composes the build in 2 stages. First, the Vue application is generated into static files which compiles the code into its minimalist state. Secondly, these files are then served over flask using gunicon. After completion, the application can be found on http://localhost:5000. If the port does not suit your needs you can simply change the external port located in the `docker-compose.prod.yml` file.
+The docker composes the build in 2 stages. First, the Vue application is generated into static files which compiles the code into its minimalist state. Secondly, these files are then served over flask using gunicon. After completion, the application can be found on http://localhost:5000. If the port does not suit your needs you can simply change the external port located in the `docker-compose.yml` file.
 
 ### Development Build
 
-Development build provides hot reloading and serves the frontend and backend on two different ports. To execute the development build, using the `docker-compose.yml` file as follows:
+Development build provides hot reloading and serves the frontend and backend on two different ports. To execute the development build, using the `docker-compose.dev.yml` file as follows:
 
 <p align="center"> Listing 3: Docker command for development build </p>
 
