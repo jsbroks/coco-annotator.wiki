@@ -33,7 +33,7 @@ $ cd coco-annotator
 
 ### Production Build
 
-Production build is the most stable and suitable for supporting a large user base. To execute the production build, using the `docker-compose.yml` as follows:
+Production build is the most stable and suitable for supporting a large user base. To execute the production build as follows:
 
 <p align="center"> Listing 2: Docker command for production build </p>
 
@@ -62,13 +62,15 @@ More information can be found in the [Implementation Section](/jsbroks/coco-anno
 
 ### Stopping Container
 
-The Docker container can be stopped by navigating to the applications directory and executing the command shown in the listing below. The process is independent of which build is currently running.
+The docker container can be stopped by navigating to the applications directory and executing the command shown in the listing below.
 
 <p align="center"> Listing 4: Docker command for stopping container </p>
 
 ```bash
 $ docker-compose down
 ```
+
+> The process is independent of which build is currently running.
 
 ### Windows
 
@@ -117,7 +119,7 @@ Before updating, ensure the container has stopped running.
 $ docker-compose pull
 ```
 
-The docker image containers all of the docker files and does not require the repository to be updated. If you would like to upate the files aswell use:
+The docker image containers all of the docker files and does not require the repository to be updated. If you would like to update the files as well use:
 
 <p align="center"> Listing 6: Updating the git repository </p>
 
