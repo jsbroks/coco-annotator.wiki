@@ -51,11 +51,20 @@ When a user clicks a pixels on the image, a selection is made using the [floodFi
 
 ### Eraser/Brush Tool
 
-The brush tool allows you to select a circle shape and also the the thickness in pixels. As you move your cursor over the image it leaves a stroke of color.
+The brush tool allows users to select a circle shape as well as thickness in pixels and move the cursor over the desired shape create an annotation.
 
 ### Keypoints Tool
+
+
+
 ### DEXTR
-### Copying Annotations
+
+Deep Exemtrem 
+
+### Annotate Tool
+
+### Copying Tool
+
 
 ## Modes
 ### Segment Mode
