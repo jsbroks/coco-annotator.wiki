@@ -6,6 +6,18 @@ Tools are built with Vue components that use the `tool.js` mixin to inherit func
 
 ### Selection Tool
 
+Select Tool is the default tool for the annotator and provides many useful features for inspecting metadata and modifying annotations directly on the canvas. Users can carry out any of the following operations to modify annotations:
+
+  - click and drag points to move them to there desired location
+  - hold the `shift` key well click d to remove points
+  - click any point online the stroke of the shape to add any additional points. 
+
+A white circle is created as visual feedback when a point is selected.
+
+| Option | Type | Description |
+| ------ | ---- | ----------- |
+| Show hover Text | Toggle | Show metadata when hovering over annotations (disabling can increase performance) |
+
 ### Polygon Tool
 
 The Polygon Tool creates polygonal shapes and paths (shape outlines). To complete a section place a point close to the start of your selection or click 'Close Polygon' found in the options panel. Once closed a simplification is applied to remove any excessive points and saved to the currently selected object layer.
@@ -36,6 +48,7 @@ When a user clicks a pixels on the image, a selection is made using the [floodFi
 [_Wand Keyboard Shortcuts_](https://github.com/jsbroks/coco-annotator/wiki/Keyboard-Shortcuts#wand-tool)
 
 > This tool can only be activated when an annotation layer is selected, otherwise, the tool is disabled.
+
 ### Eraser/Brush Tool
 
 The brush tool allows you to select a circle shape and also the the thickness in pixels. As you move your cursor over the image it leaves a stroke of color.
