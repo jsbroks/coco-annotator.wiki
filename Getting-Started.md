@@ -72,10 +72,6 @@ $ docker-compose down
 
 > The process is independent of which build is currently running.
 
-## Backup Database Volumes
-
-Creating backups of your datasets is always recommend for many reasons. In order to successfully backup all data create by this annotation tool, it will require completion in two parts. First, the user can create a copy of the `/datasets/` directory found at the root of the project. To backup a data volume you can run a new container using the volume you want to backup and executing the tar command to produce an archive of the volume content as described in the [docker user guide](https://docs.docker.com/storage/volumes/#backup-restore-or-migrate-data-volumes).
-
 ## Updating
 
 Before updating, ensure the container has stopped running.
@@ -93,4 +89,9 @@ The docker image containers all of the docker files and does not require the rep
 ```bash
 $ git pull
 ```
+
+## Database Backups
+
+Creating backups of your datasets is always recommend for many reasons. In order to successfully backup all data create by this annotation tool, it will require completion in two parts. First, the user can create a copy of the `/datasets/` directory found at the root of the project. To backup a data volume you can run a new container using the volume you want to backup and executing the tar command to produce an archive of the volume content as described in the [docker user guide](https://docs.docker.com/storage/volumes/#backup-restore-or-migrate-data-volumes).
+
 
