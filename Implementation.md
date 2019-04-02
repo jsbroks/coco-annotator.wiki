@@ -32,3 +32,21 @@ If a user would like to re-install COCO Annotator the task becomes more complica
 
 ```bash
 $ docker volume rm --force cocoannotator_mongodb_data
+
+## Known Issues
+
+### Windows
+
+Due to limitations of CIFS implementation in Linux kernel, file change events in mounted folders of a host are not propagated to a container by Docker for Windows ([source](https://forums.docker.com/t/file-system-watch-does-not-work-with-mounted-volumes/12038)). You can install [docker-windows-volume-watcher](https://pypi.org/project/docker-windows-volume-watcher/) or move the images into the datasets directory from within the container as shown below.
+
+#### Moving Images within a Container
+
+1. Create an image folder inside the datasets directory called `temp`. Note this will map the directory inside the container to `/data/datasets/temp`.
+2. Place folders or images inside this folder (using windows folder explorer)
+3. Create an interactive [bash shell on the container](https://docs.docker.com/engine/reference/commandline/exec/) (annotator must be running).
+```bash
+$ docker exec -it annotator_flask bash
+```
+4. [Move](https://en.wikipedia.org/wiki/Mv) the folders or images into the proper datasets folder from within the interactive bash shell terminal
+```bash
+$ mv /data/datasets/temp/some_image_folder /data/dataset/SomeDataset/
