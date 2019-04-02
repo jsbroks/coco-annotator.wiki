@@ -41,7 +41,9 @@ Production build is the most stable and suitable for supporting a large user bas
 $ docker-compose up
 ```
 
-This command will pull the latest stable image from [dockerhub](https://hub.docker.com/r/jsbroks/coco-annotator), which pre-complied with all dependencies. More information can be found in the [Implementation Section](/jsbroks/coco-annotator/wiki/Implementaiton#Production-Build).
+This command will pull the latest stable image from [dockerhub](https://hub.docker.com/r/jsbroks/coco-annotator), which pre-complied with all dependencies. The instance can be found at `http://localhost:5000/`.
+
+More information can be found in the [Implementation Section](/jsbroks/coco-annotator/wiki/Implementation#Production-Build).
 
 ### Development Build
 
@@ -52,13 +54,11 @@ Development build provides hot reloading and serves the frontend and backend on 
 ```bash
 $ docker-compose -f docker-compose.dev.yml up --build
 ```
-Using `-f` to specify which docker compose file to use and `--build` to build the project.
+> Using `-f` to specify the docker compose file and `--build` to build the project.
 
-Frontend: http://localhost:8080/
+The frontend instance can be found at `http://localhost:5000/` and backend at `http://localhost:5000/api/`.
 
-Backend: http://localhost:5000/api/
-
-It is important to note the development build is depending on ports. Since the backend is run on a different thread then the frontend, API on the frontend must be redirected to a different URL. Adjust of these ports must be done both within the `docker-compose.yml` and `client/vue.config.js` under `devServer` options.
+More information can be found in the [Implementation Section](/jsbroks/coco-annotator/wiki/Implementation#Development-Build).
 
 ### Stopping Container
 
