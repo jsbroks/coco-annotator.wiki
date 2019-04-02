@@ -37,9 +37,6 @@
     - [Production Build](/jsbroks/coco-annotator/wiki/Implementation#Production-Build)
     - [Development Build](/jsbroks/coco-annotator/wiki/Implementation#Development-Build)
   - [Future Updates](/jsbroks/coco-annotator/wiki/Implementation#Future-Updates)
-- [Tools](/jsbroks/coco-annotator/wiki/Tools)
-  - [Polygon Tool](/jsbroks/coco-annotator/wiki/Tools#polygonlasso-tool)
-  - [Magic Wand](/jsbroks/coco-annotator/wiki/Tools#magic-wand-tool)
 - [REST API](/jsbroks/coco-annotator/wiki/rest-api)
 - [Keyboard Shortcuts](/jsbroks/coco-annotator/wiki/Keyboard-Shortcuts)
 - FAQ
