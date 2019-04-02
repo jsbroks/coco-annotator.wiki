@@ -36,7 +36,7 @@ $ docker volume rm --force cocoannotator_mongodb_data
 
 ## Known Issues
 
-### Windows
+### Windows File Watcher
 
 Due to limitations of CIFS implementation in Linux kernel, file change events in mounted folders of a host are not propagated to a container by Docker for Windows ([source](https://forums.docker.com/t/file-system-watch-does-not-work-with-mounted-volumes/12038)). You can install [docker-windows-volume-watcher](https://pypi.org/project/docker-windows-volume-watcher/) or move the images into the datasets directory from within the container as shown below.
 
