@@ -28,6 +28,7 @@
   - [Web Client](/jsbroks/coco-annotator/wiki/Implementation#Web-Client)
   - [Workers](/jsbroks/coco-annotator/wiki/Implementation#Workers)
     - [Distributed Task Queue](/jsbroks/coco-annotator/wiki/Implementation#Distributed-Task-Queue)
+  - [Database](/jsbroks/coco-annotator/wiki/Implementation#database)
 - [Image Annotator](/jsbroks/coco-annotator/wiki/Image-Annotator)
   - [Overview]()
   - [Tools](/jsbroks/coco-annotator/wiki/Image-Annotator#Tools)
