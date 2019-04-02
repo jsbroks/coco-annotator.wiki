@@ -32,6 +32,7 @@ If a user would like to re-install COCO Annotator the task becomes more complica
 
 ```bash
 $ docker volume rm --force cocoannotator_mongodb_data
+```
 
 ## Known Issues
 
@@ -50,3 +51,4 @@ $ docker exec -it annotator_flask bash
 4. [Move](https://en.wikipedia.org/wiki/Mv) the folders or images into the proper datasets folder from within the interactive bash shell terminal
 ```bash
 $ mv /data/datasets/temp/some_image_folder /data/dataset/SomeDataset/
+```
