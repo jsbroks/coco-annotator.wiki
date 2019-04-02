@@ -17,6 +17,7 @@
 > Currently, Docker is the only supported method for installation. If an alternative method is required, the Dockerfiles can act as a break-down for the required environment.
 
 ## Downloading
+
 The latest version can be downloaded from [GitHub](https://github.com/jsbroks/coco-annotator) or by executing the commands shown in the listing below.
 
 <p align="center"> Listing 1: Download COCO Annotator via command line </p>
@@ -32,7 +33,7 @@ $ cd coco-annotator
 
 ### Production Build
 
-Production build is the most stable and suitable for large scaling. To execute the production build, using the `docker-compose.yml` as follows:
+Production build is the most stable and suitable for supporting a large user base. To execute the production build, using the `docker-compose.yml` as follows:
 
 <p align="center"> Listing 2: Docker command for production build </p>
 
@@ -40,7 +41,7 @@ Production build is the most stable and suitable for large scaling. To execute t
 $ docker-compose up
 ```
 
-The docker composes the build in 2 stages. First, the Vue application is generated into static files which compiles the code into its minimalist state. Secondly, these files are then served over flask using gunicon. After completion, the application can be found on http://localhost:5000. If the port does not suit your needs you can simply change the external port located in the `docker-compose.yml` file.
+This command will pull the latest stable image from [dockerhub](https://hub.docker.com/r/jsbroks/coco-annotator), which pre-complied with all dependencies. More information can be found in the [Implementation Section](/jsbroks/coco-annotator/wiki/Implementaiton#Production-Build).
 
 ### Development Build
 
