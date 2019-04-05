@@ -8,9 +8,7 @@
 
 ## Web Server
 
-The web server is built on top of [Flask](http://flask.pocoo.org/), which is used to provide two important services. Firstly, it serves the web client to user via HTML and JavaScript. Secondly, every operation a user executes is handled by the web server. When requests that require long execution are called, the web server  pass them to the workers instance, via [RabbitMQ](https://www.rabbitmq.com/), so it can continue to handle other requests from users (more information can be found in the [Workers]() section).
-
-In order to scale and perform well the server uses [Eventlet](https://eventlet.net/) and [gunicorn](https://gunicorn.org/) to handle concurrent networking and performing non-blocking I/O requests. This allows the server to handle thousands of requests per seconds without delays to other users. 
+The web server is built on top of [Flask](http://flask.pocoo.org/) and uses [Eventlet](https://eventlet.net/) along with [gunicorn](https://gunicorn.org/) to handle concurrent networking for two important services. Firstly, it serves the web client to user via HTML and JavaScript. Secondly, every operation a user executes is handled by the web server. When requests that require long execution are called, the web server pass them to the [workers]() instance, via [RabbitMQ](https://www.rabbitmq.com/). This allows the server to handle thousands of requests per seconds without delays to other users. 
 
 ## Web Client
 
