@@ -29,7 +29,7 @@
   - [Workers](/jsbroks/coco-annotator/wiki/Implementation#Workers)
     - [Distributed Task Queue](/jsbroks/coco-annotator/wiki/Implementation#Distributed-Task-Queue)
   - [Database](/jsbroks/coco-annotator/wiki/Implementation#database)
-  - [Known Issues](/jsbroks/coco-annotator/wiki/Known-Issues)
+  - [Known Issues](/jsbroks/coco-annotator/wiki/Implementation#known-issues)
 - [Image Annotator](/jsbroks/coco-annotator/wiki/Image-Annotator)
   - [Overview]()
   - [Tools](/jsbroks/coco-annotator/wiki/Image-Annotator#Tools)
