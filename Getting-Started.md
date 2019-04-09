@@ -94,4 +94,72 @@ $ git pull
 
 Creating backups of your datasets is always recommend for many reasons. In order to successfully backup all data create by this annotation tool, it will require completion in two parts. First, the user can create a copy of the `/datasets/` directory found at the root of the project. To backup a data volume you can run a new container using the volume you want to backup and executing the tar command to produce an archive of the volume content as described in the [docker user guide](https://docs.docker.com/storage/volumes/#backup-restore-or-migrate-data-volumes).
 
+## Dedicated Server/VPS Setup
 
+### Setting up Lets Encrypt and Nginx
+
+```yml
+version: '3'
+services:
+    letsencrypt:
+        image: linuxserver/letsencrypt
+        container_name: letsencrypt
+        network_mode: "host"
+        restart: always
+        ports:
+            - 80:80
+            - 443:443
+        volumes:
+            - ./config:/config
+        environment:
+            # Domain name
+            - URL=example.com
+            - TZ=America/New_York
+            - PGID=1000
+            - PUID=1000
+            # Subdomains to encrypt
+            - SUBDOMAINS=www,annotator
+        cap_add:
+            - NET_ADMIN
+```
+
+
+```
+server {
+        listen 80;
+        server_name _;
+        return 301 https://$host$request_uri;
+}
+
+server {
+        listen 443 ssl;
+        server_name _;
+
+        root /config/www;
+        include /config/nginx/ssl.conf;
+
+        location / {
+                index index.html index.htm;
+                include /config/nginx/proxy.conf;
+        }
+}
+
+server {
+        listen 443 ssl;
+        server_name annotator.*;
+
+        include /config/nginx/ssl.conf;
+
+        location / {
+                include /config/nginx/proxy.conf;
+                proxy_pass http://localhost:5000/;
+        }
+        location /socket.io {
+                include /config/nginx/proxy.conf;
+                proxy_buffering off;
+                proxy_set_header Upgrade $http_upgrade;
+                proxy_set_header Connection "Upgrade";
+                proxy_pass http://localhost:5000/socket.io;
+        }
+}
+```
