@@ -96,13 +96,17 @@ Creating backups of your datasets is always recommend for many reasons. In order
 
 ## Dedicated Server/VPS Setup
 
-One of COCO Annotator's largest feature is its ability scale annotator which can be used for crowdsourcing or creating a centralized dataset among colleagues. This section will explain how to set up a single on a server to provided external access. Root access to the server is required to modify files created by the docker image.
+One of COCO Annotator's largest feature is its ability scale, allowing users to create a centralized place for datasets and provide external access for crowdsourcing. This section will explain how to set up an instance on a server for external access. Root access to the server is required to modify files created by the docker image.
 
 A recommended server specification is 2GB RAM and 2 CPU Cores for running a basic instance. If the annotator is to be used with images larger then 1 megapixel, increasing the RAM can greatly help performance.
 
+In order to provide a secure set up `https` (vs normal `http`) is **strongly recommend** as all communications between the user's browser and the website are encrypted. This guide shows setting up Lets Encrypt and Nginx to create an `HTTPS` between client and server on a sub-domain.
+
 ### Setting up Lets Encrypt and Nginx
 
+Let's Encrypt is a free, and automated application for creating a secure sockets layer between the client and server. Nginx is a high-performance load balancer webserver for handle requests and domains. 
 
+Using the `docker-compose` provided below a user can get a basic set up running with both Nginx and Let's Encrypt.
 
 ```yml
 version: 3
