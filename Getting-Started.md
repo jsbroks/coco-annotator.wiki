@@ -33,7 +33,7 @@ $ cd coco-annotator
 
 ### Production Build
 
-Production build is the most stable and suitable for supporting a large user base. To execute the production build as follows:
+Production build is the most stable and suitable for supporting a large user base. To execute the production build in the root directory of the cloned repository as follows:
 
 <p align="center"> Listing 2: Docker command for production build </p>
 
