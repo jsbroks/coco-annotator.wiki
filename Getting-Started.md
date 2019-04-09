@@ -96,7 +96,13 @@ Creating backups of your datasets is always recommend for many reasons. In order
 
 ## Dedicated Server/VPS Setup
 
+One of COCO Annotator's largest feature is its ability scale annotator which can be used for crowdsourcing or creating a centralized dataset among colleagues. This section will explain how to set up a single on a server to provided external access. Root access to the server is required to modify files created by the docker image.
+
+A recommended server specification is 2GB RAM and 2 CPU Cores for running a basic instance. If the annotator is to be used with images larger then 1 megapixel, increasing the RAM can greatly help performance.
+
 ### Setting up Lets Encrypt and Nginx
+
+
 
 ```yml
 version: 3
