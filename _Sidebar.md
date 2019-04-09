@@ -11,6 +11,7 @@
   - [Stopping](/jsbroks/coco-annotator/wiki/Getting-Started#Stopping)
   - [Updating](/jsbroks/coco-annotator/wiki/Getting-Started#Updating)
   - [Database Backups](/jsbroks/coco-annotator/wiki/Getting-Started#Creating-Data-Backups)
+  - [Dedicated Server/VPS](/jsbroks/coco-annotator/wiki/Getting-Started#dedicated-servervps-setup)
 - [Usage](/jsbroks/coco-annotator/wiki/Usage)
   - [Creating Users](/jsbroks/coco-annotator/wiki/Usage#Creating-Users )
     - [User Permissions](/jsbroks/coco-annotator/wiki/Usage#User-Permissions)
