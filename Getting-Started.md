@@ -99,12 +99,12 @@ Creating backups of your datasets is always recommend for many reasons. In order
 ### Setting up Lets Encrypt and Nginx
 
 ```yml
-version: '3'
+version: 3
 services:
     letsencrypt:
         image: linuxserver/letsencrypt
         container_name: letsencrypt
-        network_mode: "host"
+        network_mode: host
         restart: always
         ports:
             - 80:80
@@ -123,7 +123,8 @@ services:
             - NET_ADMIN
 ```
 
-`/config/nginx/site-confs/default`
+Nginx configuration for passing the annotator though `/config/nginx/site-confs/default`.
+
 ```
 server {
         listen 80;
