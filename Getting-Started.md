@@ -123,7 +123,7 @@ services:
             - NET_ADMIN
 ```
 
-
+`/config/nginx/site-confs/default`
 ```
 server {
         listen 80;
