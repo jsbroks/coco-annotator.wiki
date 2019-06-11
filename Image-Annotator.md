@@ -63,6 +63,14 @@ Deep Exemtrem
 
 ### Annotate Tool
 
+The Annotate Tool was created to allow for circular annotations. This means, as you create training data and train a model you can call on it to annotate more images for you quicker. 
+
+By default this tool is disabled and required adding of API URL to the dataset. This will be the URL the annotate will post the image and apply any annotations returned to your current image. Inside the annotator click the settings icon on the left panel. Type the URL of the model (if using the built in MaskRCNN its `/api/model/maskrcnn`)
+
+#### MaskRCNN
+
+Pre-configued support for MaskRCNN comes right in the annotator. Take a look at issue [#176](https://github.com/jsbroks/coco-annotator/issues/176) for more information.
+
 ### Copying Tool
 
 
