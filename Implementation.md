@@ -48,7 +48,7 @@ Due to limitations of CIFS implementation in Linux kernel, file change events in
 2. Place folders or images inside this folder (using windows folder explorer)
 3. Create an interactive [bash shell on the container](https://docs.docker.com/engine/reference/commandline/exec/) (annotator must be running).
 ```bash
-$ docker exec -it annotator_flask bash
+$ docker exec -it annotator_webclient bash
 ```
 4. [Move](https://en.wikipedia.org/wiki/Mv) the folders or images into the proper datasets folder from within the interactive bash shell terminal
 ```bash
