@@ -1,1 +1,1 @@
-this is a custom footer added by a random person :)
+it seems cool!
