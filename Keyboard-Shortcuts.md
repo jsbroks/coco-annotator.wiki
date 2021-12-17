@@ -23,6 +23,7 @@ These shortcuts are always active no matter which tool is currently selected.
 | `S` | Activates select tool |
 | `W` | Activates wand tool |
 | `E` | Activates eraser tool |
+| `B` | Activates brush tool |
 
 ### Polygon Tool
 These shortcuts are active when the Polygon Tool is selected.
